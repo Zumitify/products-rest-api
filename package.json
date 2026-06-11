@@ -1,0 +1,25 @@
+{
+  "name": "products-rest-api",
+  "version": "1.0.0",
+  "description": "A simple RESTful API with SQLite database integration providing CRUD operations for products.",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node src/seed.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "rest",
+    "api",
+    "express",
+    "sqlite",
+    "crud"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "express": "^4.21.2"
+  }
+}
